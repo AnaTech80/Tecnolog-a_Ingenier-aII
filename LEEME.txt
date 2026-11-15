@@ -1,4 +1,4 @@
-VERSIÓN 2.6 (simulador que recorre la viga; viga isostática, hiperestática e hipostática; DCL completo; repaso de trigonometría y descomposición de fuerzas; procedimiento práctico de equilibrio; infografías CC BY-NC-SA 4.0 de TecnoHelmántica, currículo de Castilla y León)
+VERSIÓN 2.7 (ejemplo 4 de vigas con voladizo; seis casos fundamentales; esfuerzos de un vistazo; grietas en vigas; ensayo de flexión; infografías CC BY-NC-SA 4.0 de TecnoHelmántica, currículo de Castilla y León)
 
 SITIO WEB · Tecnología e Ingeniería II (Materiales y Estructuras)
 
