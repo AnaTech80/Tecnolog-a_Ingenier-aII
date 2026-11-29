@@ -1,4 +1,4 @@
-VERSIÓN 2.7 (ejemplo 4 de vigas con voladizo; seis casos fundamentales; esfuerzos de un vistazo; grietas en vigas; ensayo de flexión; infografías CC BY-NC-SA 4.0 de TecnoHelmántica, currículo de Castilla y León)
+VERSIÓN 2.9 (nueva unidad 3 «Máquinas térmicas» con simuladores propios; simuladores de TecnoHelmántica de diagramas de equilibrio, ensayos y máquinas térmicas; infografías CC BY-NC-SA 4.0 y CC BY-NC 4.0 de TecnoHelmántica, currículo de Castilla y León)
 
 SITIO WEB · Tecnología e Ingeniería II (Materiales y Estructuras)
 
